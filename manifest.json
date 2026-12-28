@@ -1,6 +1,6 @@
 {
-  "name": "Q4 Lift",
-  "short_name": "Q4 Lift",
+  "name": "Lift",
+  "short_name": "Lift",
   "description": "Today's lift, food log, daily checklist and notes. Data stays on your phone.",
   "start_url": "./",
   "scope": "./",
